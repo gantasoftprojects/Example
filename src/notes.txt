@@ -1,0 +1,75 @@
+class,interface, variables,methods
+
+
+characters(a-z, A-Z)
+numbers or digits(0-9)
+you can use the numbers but don't start with a number
+Special symbols($,_)
+Don't give spaces inside the identifier Name
+Java Identifiers are case sensitive
+
+example
+EXAMPLE
+Example
+example_one
+example675
+678798example(x)
+
+
+Developers
+
+class or interface name
+
+Student, Employee, Company
+
+StudentDetails, EmployeeDetails, CompanyName,
+
+
+syntax:
+ class ClassName{
+  methods
+  variables
+ }
+
+ Ex:
+ class Student{}
+ class Employee{}
+ class CompanyInformation{}
+
+
+
+ variables:
+ keywords  datatype  variableName=constantvalue;
+  datatype variableName=constantvalue;
+
+ String -->  text
+ int --> numbers
+
+
+  class Student{
+    String name="Suresh";
+    int id=89;
+    int marks=80;
+    collegeName="Gantasoft"
+
+  }
+
+
+ trainer Suresh
+
+ student ritvik
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
