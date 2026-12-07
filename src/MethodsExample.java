@@ -59,5 +59,34 @@ Repository
  | -->  feature/us01-user-registration
  |        pr(Pull Request)
        Title : US 01 : User Registration
+temparory store
+variables
+arrays
+collections
+
+operators:
+conditional statements
+loops
+
+oops
+methods
+
+
+
+localhost:8000/api/v1/user-register --> methods(request,db) --> shema --> service --> model --> table
+
+
+step1: table creator
+step2: model creator
+step3: schema
+step4: service
+step5: routing
+step5: main.py
+
+
+
+
+
+
 
  */
